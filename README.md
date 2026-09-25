@@ -59,5 +59,3 @@ cd ..\catalogo
 - `DB_PASSWORD`
 - `ENTRA_ISSUER`
 - `ENTRA_AUDIENCE`
-
-No versionar contraseñas, tokens ni archivos `.env` reales.
