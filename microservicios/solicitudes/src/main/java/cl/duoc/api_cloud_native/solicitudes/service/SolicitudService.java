@@ -1,0 +1,73 @@
+package cl.duoc.api_cloud_native.solicitudes.service;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
+
+import cl.duoc.api_cloud_native.solicitudes.model.EstadoSolicitud;
+import cl.duoc.api_cloud_native.solicitudes.model.Solicitud;
+import cl.duoc.api_cloud_native.solicitudes.repository.SolicitudRepository;
+
+@Service
+public class SolicitudService {
+
+    private static final Map<EstadoSolicitud, Set<EstadoSolicitud>> TRANSICIONES_VALIDAS = Map.of(
+        EstadoSolicitud.CREADA, Set.of(EstadoSolicitud.ASIGNADA, EstadoSolicitud.CANCELADA),
+        EstadoSolicitud.ASIGNADA, Set.of(EstadoSolicitud.EN_PROCESO, EstadoSolicitud.CANCELADA),
+        EstadoSolicitud.EN_PROCESO, Set.of(EstadoSolicitud.RESUELTA, EstadoSolicitud.CANCELADA),
+        EstadoSolicitud.RESUELTA, Set.of(EstadoSolicitud.CERRADA),
+        EstadoSolicitud.CERRADA, Set.of(),
+        EstadoSolicitud.CANCELADA, Set.of()
+);
+
+private final SolicitudRepository solicitudRepository;
+
+public SolicitudService(SolicitudRepository solicitudRepository) {
+    this.solicitudRepository = solicitudRepository;
+}
+
+public Solicitud crearSolicitud(Solicitud solicitud, String usuarioSolicitante) {
+    // El backend controla estos campos; no se confía en valores enviados por el cliente.
+    solicitud.setId(null);
+    solicitud.setUsuarioSolicitante(usuarioSolicitante);
+    solicitud.setEstado(EstadoSolicitud.CREADA);
+    solicitud.setFechaCreacion(null);
+    return solicitudRepository.save(solicitud);
+}
+
+public List<Solicitud> obtenerMias(String usuarioSolicitante) {
+    return solicitudRepository.findByUsuarioSolicitante(usuarioSolicitante);
+}
+
+public List<Solicitud> obtenerTodas() {
+    return solicitudRepository.findAll();
+}
+
+public Solicitud obtenerPorId(Long id) {
+    return solicitudRepository.findById(id)
+            .orElseThrow(() -> new ResponseStatusException(
+                    HttpStatus.NOT_FOUND,
+                    "Solicitud no encontrada"
+            ));
+}
+
+public Solicitud cambiarEstado(Long id, EstadoSolicitud nuevoEstado) {
+    Solicitud solicitud = obtenerPorId(id);
+    EstadoSolicitud estadoActual = solicitud.getEstado();
+
+    if (!TRANSICIONES_VALIDAS.getOrDefault(estadoActual, Set.of()).contains(nuevoEstado)) {
+        throw new ResponseStatusException(
+                HttpStatus.BAD_REQUEST,
+                "Transición de estado inválida: " + estadoActual + " -> " + nuevoEstado
+        );
+    }
+
+    solicitud.setEstado(nuevoEstado);
+    return solicitudRepository.save(solicitud);
+}
+    
+}

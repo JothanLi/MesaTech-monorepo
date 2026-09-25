@@ -1,0 +1,163 @@
+package com.mesaTech.mesaTech_bff.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.http.HttpMethod;
+import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.web.SecurityFilterChain;
+
+@Configuration
+public class SecurityConfig {
+
+    @Bean
+    SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
+
+        http
+            .csrf(csrf -> csrf.disable())
+
+            .sessionManagement(session -> session
+                .sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+            )
+
+            .authorizeHttpRequests(auth -> auth
+
+                // =========================
+                // CATÁLOGO - CONSULTA
+                // Cliente / Operador / Admin
+                // =========================
+
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v1/catalogo"
+                )
+                .hasAnyAuthority(
+                    "ROL_CLIENTE",
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v1/catalogo/categorias",
+                    "/v1/catalogo/categorias/*",
+                    "/v1/catalogo/prioridades",
+                    "/v1/catalogo/prioridades/*"
+                )
+                .hasAnyAuthority(
+                    "ROL_CLIENTE",
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // =========================
+                // CATÁLOGO - ADMIN
+                // =========================
+
+                .requestMatchers(
+                    HttpMethod.POST,
+                    "/v1/catalogo/categorias",
+                    "/v1/catalogo/prioridades"
+                )
+                .hasAuthority("ROL_ADMIN")
+
+                .requestMatchers(
+                    HttpMethod.PUT,
+                    "/v1/catalogo/categorias/*",
+                    "/v1/catalogo/prioridades/*"
+                )
+                .hasAuthority("ROL_ADMIN")
+
+                .requestMatchers(
+                    HttpMethod.DELETE,
+                    "/v1/catalogo/categorias/*",
+                    "/v1/catalogo/prioridades/*"
+                )
+                .hasAuthority("ROL_ADMIN")
+
+                // =========================
+                // SOLICITUDES
+                // =========================
+
+                // Crear solicitud
+                .requestMatchers(
+                    HttpMethod.POST,
+                    "/v1/solicitudes"
+                )
+                .hasAnyAuthority(
+                    "ROL_CLIENTE",
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // Ver solicitudes propias
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v1/solicitudes/mias"
+                )
+                .hasAnyAuthority(
+                    "ROL_CLIENTE",
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // Ver todas
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v1/solicitudes"
+                )
+                .hasAnyAuthority(
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // Ver solicitud por ID
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v1/solicitudes/*"
+                )
+                .hasAnyAuthority(
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // IMPORTANTE:
+                // tu Controller usa PUT, no PATCH
+                .requestMatchers(
+                    HttpMethod.PUT,
+                    "/v1/solicitudes/*/estado"
+                )
+                .hasAnyAuthority(
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // =========================
+                // VERSION 2
+                // =========================
+
+                .requestMatchers(
+                    HttpMethod.GET,
+                    "/v2/solicitudes/*"
+                )
+                .hasAnyAuthority(
+                    "ROL_OPERADOR",
+                    "ROL_ADMIN"
+                )
+
+                // Todo lo demás requiere token válido
+                .anyRequest()
+                .authenticated()
+            )
+
+            .oauth2ResourceServer(oauth2 ->
+                oauth2.jwt(jwt ->
+                    jwt.jwtAuthenticationConverter(
+                        new JwtAuthConverter()
+                    )
+                )
+            );
+
+        return http.build();
+    }
+}
