@@ -1,5 +1,21 @@
 # MesaTech Backend Monorepo
 
+## Evaluación parcial 2
+
+Catálogo publica categorías en RabbitMQ; Solicitudes las persiste en su RDS independiente
+y las ofrece por el BFF en `GET /v1/solicitudes/categorias`. Las solicitudes nuevas aceptan
+`categoriaId` y requieren que la categoría ya haya sido recibida.
+
+- [Guía EP2: arquitectura, variables, compilación, despliegue y contrato](docs/EP2.md)
+- [Pruebas P1-P8, informe y guion de presentación](docs/EVIDENCIAS.md)
+- [Docker Compose del broker](infra/rabbitmq/compose.yaml)
+
+Estado: adaptación del backend; despliegue AWS, evidencias reales e integración React
+pendientes. El frontend no estaba en el material proporcionado. Las variables DB_URL,
+DB_USER, DB_PASSWORD y credenciales RabbitMQ son obligatorias en cada microservicio;
+copiar los `.env.example` por componente. Java no carga `.env` automáticamente: exportar
+las variables o usar el servicio systemd incluido. Las pruebas usan H2 y mocks, no AWS.
+
 Este repositorio reúne los tres componentes backend de MesaTech como proyectos Spring Boot independientes.
 
 ## Estructura

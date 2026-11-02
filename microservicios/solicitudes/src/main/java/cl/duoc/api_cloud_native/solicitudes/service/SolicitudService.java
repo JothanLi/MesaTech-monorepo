@@ -26,11 +26,21 @@ public class SolicitudService {
 
 private final SolicitudRepository solicitudRepository;
 
-public SolicitudService(SolicitudRepository solicitudRepository) {
+private final cl.duoc.api_cloud_native.catalogo.CategoriaLocalRepository categorias;
+public SolicitudService(SolicitudRepository solicitudRepository,
+        cl.duoc.api_cloud_native.catalogo.CategoriaLocalRepository categorias) {
     this.solicitudRepository = solicitudRepository;
+    this.categorias = categorias;
 }
 
 public Solicitud crearSolicitud(Solicitud solicitud, String usuarioSolicitante) {
+    var local = solicitud.getCategoriaId() != null
+        ? categorias.findById(solicitud.getCategoriaId())
+        : categorias.findByNombre(solicitud.getCategoria() == null ? "" : solicitud.getCategoria().trim());
+    var categoria = local.orElseThrow(() -> new ResponseStatusException(HttpStatus.CONFLICT,
+        "La categoria todavia no esta disponible en Solicitudes. Actualice las categorias locales."));
+    solicitud.setCategoriaId(categoria.getCategoriaId());
+    solicitud.setCategoria(categoria.getNombre());
     // El backend controla estos campos; no se confía en valores enviados por el cliente.
     solicitud.setId(null);
     solicitud.setUsuarioSolicitante(usuarioSolicitante);

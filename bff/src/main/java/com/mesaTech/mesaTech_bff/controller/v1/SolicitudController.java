@@ -19,6 +19,10 @@ public class SolicitudController {
         this.solicitudService = solicitudService;
     }
 
+    @GetMapping("/categorias")
+    public Object obtenerCategoriasLocales(@RequestHeader("Authorization") String token) {
+        return solicitudService.obtenerCategoriasLocales(token);
+    }
     // GET /v1/solicitudes
     // Operador / Admin
 

@@ -19,8 +19,10 @@ public class Solicitud {
     @NotBlank( message = "La descripción es obligatoria")
     private String descripcion;
 
-    @NotBlank(message = "La categoría es obligatoria")
     private String categoria;
+    private Long categoriaId;
+    public Long getCategoriaId() { return categoriaId; }
+    public void setCategoriaId(Long categoriaId) { this.categoriaId = categoriaId; }
 
     @NotBlank(message = "La prioridad es obligatoria")
     private String prioridad;

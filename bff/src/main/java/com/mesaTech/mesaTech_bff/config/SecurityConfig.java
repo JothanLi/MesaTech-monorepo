@@ -93,7 +93,8 @@ public class SecurityConfig {
                 // Ver solicitudes propias
                 .requestMatchers(
                     HttpMethod.GET,
-                    "/v1/solicitudes/mias"
+                    "/v1/solicitudes/mias",
+                    "/v1/solicitudes/categorias"
                 )
                 .hasAnyAuthority(
                     "ROL_CLIENTE",

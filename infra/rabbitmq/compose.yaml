@@ -1,0 +1,24 @@
+name: mesatech-broker
+services:
+  rabbitmq:
+    image: rabbitmq:4.1.4-management
+    hostname: mesatech-rabbit
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_ADMIN_USER:?Definir usuario administrador}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_ADMIN_PASSWORD:?Definir password administrador}
+      RABBITMQ_DEFAULT_VHOST: mesatech
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+volumes:
+  rabbitmq_data:
+    name: mesatech_rabbitmq_data

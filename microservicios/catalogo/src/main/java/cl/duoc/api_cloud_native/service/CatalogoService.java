@@ -12,6 +12,10 @@ import java.util.List;
 
 @Service
 public class CatalogoService {
+        @Autowired
+        private cl.duoc.api_cloud_native.messaging.CategoriaPublisher categoriaPublisher;
+        private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(CatalogoService.class);
+
 
         @Autowired
         private CategoriaRepository categoriaRepository;
@@ -48,7 +52,26 @@ public class CatalogoService {
         }
 
         public Categoria crearCategoria(Categoria categoria) {
-                return categoriaRepository.save(categoria);
+                if (categoria.getNombre() == null || categoria.getNombre().isBlank()
+                        || categoria.getNombre().trim().length() > 255) {
+                    throw new org.springframework.web.server.ResponseStatusException(
+                        org.springframework.http.HttpStatus.BAD_REQUEST, "Nombre obligatorio, maximo 255 caracteres");
+                }
+                categoria.setId(null);
+                categoria.setNombre(categoria.getNombre().trim());
+                // La transaccion del repositorio termina ANTES de publicar: no hay atomicidad DB/broker.
+                Categoria guardada = categoriaRepository.saveAndFlush(categoria);
+                var evento = new cl.duoc.api_cloud_native.messaging.CategoriaCreadaEvent(
+                    java.util.UUID.randomUUID().toString(), "categoria.creada", java.time.Instant.now().toString(),
+                    guardada.getId(), guardada.getNombre());
+                log.info("categoria_guardada categoriaId={} eventId={}", guardada.getId(), evento.eventId());
+                try {
+                    categoriaPublisher.publicar(evento);
+                } catch (org.springframework.amqp.AmqpException ex) {
+                    log.warn("publicacion_no_confirmada categoriaId={} eventId={}", guardada.getId(), evento.eventId());
+                    throw new cl.duoc.api_cloud_native.messaging.PublicacionFallidaException(evento, ex);
+                }
+                return guardada;
         }
 
         public void eliminarCategoria(Long id) {

@@ -15,6 +15,9 @@ public class SolicitudService {
         this.solicitudClient = solicitudClient;
     }
 
+    public Object obtenerCategoriasLocales(String token) {
+        return solicitudClient.obtenerCategoriasLocales(token);
+    }
     public Object obtenerSolicitudes(String token) {
 
         return solicitudClient.obtenerSolicitudes(token);

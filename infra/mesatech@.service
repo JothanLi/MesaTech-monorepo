@@ -1,0 +1,16 @@
+[Unit]
+Description=MesaTech %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/mesatech/%i
+EnvironmentFile=/etc/mesatech/%i.env
+ExecStart=/usr/bin/java -jar /opt/mesatech/%i/app.jar
+Restart=on-failure
+RestartSec=10
+SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target

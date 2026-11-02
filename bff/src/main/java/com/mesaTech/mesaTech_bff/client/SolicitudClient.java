@@ -20,6 +20,10 @@ public class SolicitudClient {
                 .build();
     }
 
+    public Object obtenerCategoriasLocales(String token) {
+        return restClient.get().uri("/v1/solicitudes/categorias")
+                .header("Authorization", token).retrieve().body(Object.class);
+    }
     // V1
 
     public Object obtenerSolicitudes(String token) {
