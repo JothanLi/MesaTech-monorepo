@@ -1,5 +1,18 @@
 # MesaTech Backend Monorepo
 
+## Evaluación parcial 3
+
+Kafka agrega atención de solicitudes, historial de estados y auditoría de prioridades.
+Incluye outbox transaccional, validación antes del servicio, DLQ, reintentos y logs UTC.
+
+- [Implementación, recuperación AWS y pruebas EP3](docs/EP3.md)
+- [Informe y capturas del proceso](docs/ep3/informe.html)
+- [Brokers RabbitMQ y Kafka](infra/brokers/compose.yaml)
+- [Seis JSON y generador de pruebas](pruebas/ep3/)
+
+Compilar desde la raíz, o usar `-pl microservicios/catalogo -am` para incluir el
+nuevo módulo compartido `eventos`. El despliegue AWS y sus evidencias están en curso.
+
 ## Evaluación parcial 2
 
 Catálogo publica categorías en RabbitMQ; Solicitudes las persiste en su RDS independiente

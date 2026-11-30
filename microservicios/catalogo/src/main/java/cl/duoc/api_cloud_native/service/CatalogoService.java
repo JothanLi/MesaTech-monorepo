@@ -13,6 +13,8 @@ import java.util.List;
 @Service
 public class CatalogoService {
         @Autowired
+        private cl.duoc.api_cloud_native.eventos.PublicadorEventos eventos;
+        @Autowired
         private cl.duoc.api_cloud_native.messaging.CategoriaPublisher categoriaPublisher;
         private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(CatalogoService.class);
 
@@ -99,15 +101,25 @@ public class CatalogoService {
                 return categoriaRepository.save(categoria);
         }
 
+        @org.springframework.transaction.annotation.Transactional
         public Prioridad actualizarPrioridad(Long id, Prioridad datosActualizados) {
+                if (datosActualizados.getNivel() == null || datosActualizados.getNivel().isBlank()
+                        || datosActualizados.getNivel().length() > 255) {
+                    throw new org.springframework.web.server.ResponseStatusException(
+                        org.springframework.http.HttpStatus.BAD_REQUEST, "Nivel obligatorio, maximo 255 caracteres");
+                }
                 Prioridad prioridad = prioridadRepository
                                 .findById(id)
                                 .orElseThrow(() -> new RuntimeException(
                                                 "Prioridad no encontrada con id: " + id));
+                String anterior = prioridad.getNivel();
                 prioridad.setNivel(
                                 datosActualizados.getNivel());
                 prioridad.setDescripcion(
                                 datosActualizados.getDescripcion());
-                return prioridadRepository.save(prioridad);
+                Prioridad guardada = prioridadRepository.save(prioridad);
+                eventos.registrar(cl.duoc.api_cloud_native.eventos.Topicos.PRIORIDAD,
+                    cl.duoc.api_cloud_native.eventos.Evento.prioridad(id, anterior, guardada.getNivel()));
+                return guardada;
         }
 }

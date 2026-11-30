@@ -27,12 +27,16 @@ public class SolicitudService {
 private final SolicitudRepository solicitudRepository;
 
 private final cl.duoc.api_cloud_native.catalogo.CategoriaLocalRepository categorias;
+private final cl.duoc.api_cloud_native.eventos.PublicadorEventos eventos;
 public SolicitudService(SolicitudRepository solicitudRepository,
-        cl.duoc.api_cloud_native.catalogo.CategoriaLocalRepository categorias) {
+        cl.duoc.api_cloud_native.catalogo.CategoriaLocalRepository categorias,
+        cl.duoc.api_cloud_native.eventos.PublicadorEventos eventos) {
     this.solicitudRepository = solicitudRepository;
     this.categorias = categorias;
+    this.eventos = eventos;
 }
 
+@org.springframework.transaction.annotation.Transactional
 public Solicitud crearSolicitud(Solicitud solicitud, String usuarioSolicitante) {
     var local = solicitud.getCategoriaId() != null
         ? categorias.findById(solicitud.getCategoriaId())
@@ -46,7 +50,10 @@ public Solicitud crearSolicitud(Solicitud solicitud, String usuarioSolicitante) 
     solicitud.setUsuarioSolicitante(usuarioSolicitante);
     solicitud.setEstado(EstadoSolicitud.CREADA);
     solicitud.setFechaCreacion(null);
-    return solicitudRepository.save(solicitud);
+    Solicitud guardada = solicitudRepository.save(solicitud);
+    eventos.registrar(cl.duoc.api_cloud_native.eventos.Topicos.CREADAS,
+        cl.duoc.api_cloud_native.eventos.Evento.creada(guardada.getId(), guardada.getPrioridad()));
+    return guardada;
 }
 
 public List<Solicitud> obtenerMias(String usuarioSolicitante) {
@@ -65,6 +72,7 @@ public Solicitud obtenerPorId(Long id) {
             ));
 }
 
+@org.springframework.transaction.annotation.Transactional
 public Solicitud cambiarEstado(Long id, EstadoSolicitud nuevoEstado) {
     Solicitud solicitud = obtenerPorId(id);
     EstadoSolicitud estadoActual = solicitud.getEstado();
@@ -77,7 +85,10 @@ public Solicitud cambiarEstado(Long id, EstadoSolicitud nuevoEstado) {
     }
 
     solicitud.setEstado(nuevoEstado);
-    return solicitudRepository.save(solicitud);
+    Solicitud guardada = solicitudRepository.save(solicitud);
+    eventos.registrar(cl.duoc.api_cloud_native.eventos.Topicos.ESTADO,
+        cl.duoc.api_cloud_native.eventos.Evento.estado(guardada.getId(), estadoActual.name(), nuevoEstado.name()));
+    return guardada;
 }
     
 }

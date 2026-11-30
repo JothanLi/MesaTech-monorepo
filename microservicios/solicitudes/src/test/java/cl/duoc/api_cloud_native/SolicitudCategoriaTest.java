@@ -12,7 +12,8 @@ import static org.junit.jupiter.api.Assertions.*;
 class SolicitudCategoriaTest {
     private final SolicitudRepository repository = mock(SolicitudRepository.class);
     private final CategoriaLocalRepository categorias = mock(CategoriaLocalRepository.class);
-    private final SolicitudService service = new SolicitudService(repository, categorias);
+    private final cl.duoc.api_cloud_native.eventos.PublicadorEventos eventos = mock(cl.duoc.api_cloud_native.eventos.PublicadorEventos.class);
+    private final SolicitudService service = new SolicitudService(repository, categorias, eventos);
     @Test void rechazaCategoriaNoRecibida() {
         Solicitud solicitud = new Solicitud(); solicitud.setCategoriaId(1L);
         when(categorias.findById(1L)).thenReturn(Optional.empty());

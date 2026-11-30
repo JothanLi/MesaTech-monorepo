@@ -32,6 +32,22 @@ class BffEp2Test {
     @Test void rechazaSinToken() throws Exception {
         mvc.perform(get("/v1/solicitudes/categorias")).andExpect(status().isUnauthorized());
     }
+    @Test void permitePreconsultaDelFrontendSinTokenEnAmbasVersiones() throws Exception {
+        for (String ruta : List.of("/v1/solicitudes/categorias", "/v2/solicitudes/81")) {
+            mvc.perform(options(ruta).header("Origin", "http://localhost:3000")
+                .header("Access-Control-Request-Method", "GET")
+                .header("Access-Control-Request-Headers", "authorization,content-type"))
+                .andExpect(status().isOk())
+                .andExpect(header().string("Access-Control-Allow-Origin", "http://localhost:3000"));
+        }
+        verifyNoInteractions(catalogo, solicitudes);
+    }
+    @Test void rechazaPreconsultaDeOrigenNoAutorizado() throws Exception {
+        mvc.perform(options("/v1/solicitudes/categorias").header("Origin", "https://no-autorizado.invalid")
+            .header("Access-Control-Request-Method", "GET"))
+            .andExpect(status().isForbidden());
+        verifyNoInteractions(catalogo, solicitudes);
+    }
     @Test void permiteCategoriasLocalesACliente() throws Exception {
         when(solicitudes.obtenerCategoriasLocales("Bearer test")).thenReturn(List.of());
         mvc.perform(get("/v1/solicitudes/categorias").header("Authorization","Bearer test")
