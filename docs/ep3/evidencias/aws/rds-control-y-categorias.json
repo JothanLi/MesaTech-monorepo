@@ -1,0 +1,58 @@
+{
+  "catalogo": {
+    "tablas": [
+      "categorias",
+      "evento_outbox",
+      "prioridad_auditoria",
+      "prioridades"
+    ],
+    "prioridad_auditoria": {
+      "total": 35,
+      "esperados_control": 10,
+      "presentes_control": 10,
+      "faltantes": []
+    },
+    "categorias": [
+      {
+        "id": 1,
+        "descripcion": "Categor\u00eda para verificar RabbitMQ y Kafka en el laboratorio EP3.",
+        "nombre": "Soporte EP3"
+      }
+    ],
+    "outbox": {
+      "pendientes": 0
+    }
+  },
+  "solicitudes": {
+    "tablas": [
+      "categorias_locales",
+      "evento_outbox",
+      "solicitud_atencion",
+      "solicitud_historial_estado",
+      "solicitudes"
+    ],
+    "solicitud_atencion": {
+      "total": 905,
+      "esperados_control": 300,
+      "presentes_control": 300,
+      "faltantes": []
+    },
+    "solicitud_historial_estado": {
+      "total": 37,
+      "esperados_control": 10,
+      "presentes_control": 10,
+      "faltantes": []
+    },
+    "categorias_locales": [
+      {
+        "categoria_id": 1,
+        "event_id": "967e5593-b127-4c04-b021-02e794770a54",
+        "fecha_evento": "2026-11-30T04:11:33.327997900Z",
+        "nombre": "Soporte EP3"
+      }
+    ],
+    "outbox": {
+      "pendientes": 0
+    }
+  }
+}

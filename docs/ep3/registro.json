@@ -1,0 +1,296 @@
+{
+  "actualizado": "2026-11-30 01:32 America/Santiago",
+  "region": "us-east-1",
+  "vpc": "vpc-04f10129800ed9615",
+  "recursos": [
+    [
+      "Catálogo",
+      "i-06e574c437acc5df1",
+      "Java 17; Catálogo activo; IP privada 172.31.24.41"
+    ],
+    [
+      "Solicitudes y BFF",
+      "i-0f0fbfd20b3f8380a",
+      "Solicitudes y BFF activos; IP privada 172.31.30.31"
+    ],
+    [
+      "RabbitMQ y Kafka",
+      "i-0b33074e6c12bc95a",
+      "Ambos saludables; IP privada 172.31.22.97"
+    ],
+    [
+      "Kafka de otro código",
+      "i-0d0dc8f2c592bfc44",
+      "Conservada sin cambios"
+    ],
+    [
+      "RDS Catálogo",
+      "mesatech-ep3-catalogo",
+      "Disponible y privada"
+    ],
+    [
+      "RDS Solicitudes",
+      "mesatech-ep3-solicitudes",
+      "Disponible y privada"
+    ],
+    [
+      "HTTP API",
+      "dv6tqzx3t7",
+      "HTTPS; rutas de negocio JWT"
+    ],
+    [
+      "VPC link y ALB interno",
+      "v30gob / mesatech-ep3-interno",
+      "Integración privada con BFF"
+    ]
+  ],
+  "capturas": [
+    {
+      "id": "E01",
+      "archivo": "capturas/01-instancias-ec2.jpg",
+      "titulo": "Inventario EC2 después de crear los servidores",
+      "observado": "La consola muestra cuatro EC2 en ejecución. Catálogo y Solicitudes fueron creadas para MesaTech EP3. Sus comprobaciones de estado todavía indican Inicializando en esta captura.",
+      "pasos": "EC2 > Instancias > Actualizar. Revisar nombres, IDs, estado, tipo y zona. Los nuevos servidores son Ubuntu 24.04, t3.small, con discos gp3 cifrados de 16 GB e IMDSv2 obligatorio.",
+      "limite": "Esta captura acredita la creación de las instancias; todavía no acredita la ejecución de los JAR ni la comunicación entre servicios."
+    },
+    {
+      "id": "E02",
+      "archivo": "capturas/02-rds-estado-inicial.jpg",
+      "titulo": "Estado inicial de RDS antes de reconstruir MesaTech",
+      "observado": "RDS muestra una base existente denominada ventas-pcfactory. No se observan todavía las dos instancias RDS independientes de MesaTech.",
+      "pasos": "Aurora and RDS > Bases de datos. Identificar las bases existentes y separar los recursos ajenos al proyecto antes de crear las dos nuevas instancias.",
+      "limite": "Es una evidencia del punto de partida. E08 acredita posteriormente las dos RDS disponibles."
+    },
+    {
+      "id": "E03",
+      "archivo": "capturas/03-rds-creacion.jpg",
+      "titulo": "Creación de las dos RDS independientes",
+      "observado": "La consola muestra las dos nuevas instancias MySQL en estado Creando, junto a la base ajena al proyecto conservada sin cambios.",
+      "pasos": "Crear RDS MySQL 8.4.11 Single AZ db.t4g.micro, 20 GB gp3 cifrados, acceso público No y grupos separados. Solicitar administración de la contraseña maestra por AWS.",
+      "limite": "Registro intermedio del aprovisionamiento. E08 muestra la disponibilidad final."
+    },
+    {
+      "id": "E04",
+      "archivo": "capturas/04-reglas-seguridad.jpg",
+      "titulo": "Reglas internas y SSH restringido",
+      "observado": "Las reglas permiten Catálogo 8082 desde Solicitudes/BFF, 5672 y 9092 desde ambos microservicios y 3306 desde la EC2 propietaria de cada RDS. SSH está restringido al origen temporal 54.89.198.182/32.",
+      "pasos": "Consultar describe-security-group-rules para los cinco grupos de MesaTech. Revisar GroupId, puertos, grupo origen y CIDR de cada regla de entrada.",
+      "limite": "Captura anterior al arranque de JAR y brokers. E13 y E20 muestran el estado operativo posterior. Las tres reglas SSH temporales se retiraron al finalizar (E21)."
+    },
+    {
+      "id": "E05",
+      "archivo": "capturas/05-conexion-rds-tls.jpg",
+      "titulo": "Conexión de cada EC2 a su base con TLS",
+      "observado": "Las dos consultas devolvieron rc=0, los nombres mesatech_catalogo y mesatech_solicitudes, versión 8.4.11 y cifrado TLS_AES_256_GCM_SHA384.",
+      "pasos": "Mediante SSH temporal ejecutar PyMySQL desde cada EC2, recuperar el secreto administrado sin imprimirlo, verificar el certificado con el bundle oficial de RDS y consultar DATABASE, VERSION y Ssl_cipher.",
+      "limite": "Demuestra conectividad y autenticación desde cada EC2 hacia su RDS. Todavía no prueba transacciones de la aplicación Spring Boot."
+    },
+    {
+      "id": "E06",
+      "archivo": "capturas/06-rds-catalogo-privada.jpg",
+      "titulo": "Endpoint y acceso privado de RDS Catálogo",
+      "observado": "La consola muestra el endpoint exclusivo de Catálogo, puerto 3306, su grupo de seguridad propio y Accesible públicamente No.",
+      "pasos": "RDS > mesatech-ep3-catalogo > Conectividad y seguridad > Puntos de conexión > Configuraciones adicionales.",
+      "limite": "La base Catálogo pertenece al microservicio Catálogo. Sus reglas permiten 3306 sólo desde sg-0c2e7770adcddc000."
+    },
+    {
+      "id": "E07",
+      "archivo": "capturas/07-rds-solicitudes-privada.jpg",
+      "titulo": "Endpoint y acceso privado de RDS Solicitudes",
+      "observado": "La consola muestra un endpoint distinto para Solicitudes, puerto 3306, su grupo exclusivo y Accesible públicamente No.",
+      "pasos": "RDS > mesatech-ep3-solicitudes > Conectividad y seguridad > Puntos de conexión > Configuraciones adicionales.",
+      "limite": "La base Solicitudes pertenece al microservicio Solicitudes. Sus reglas permiten 3306 sólo desde sg-0eb38ae0f8ae1f815."
+    },
+    {
+      "id": "E08",
+      "archivo": "capturas/08-rds-disponibles.jpg",
+      "titulo": "Ambas RDS disponibles",
+      "observado": "Las dos instancias mesatech-ep3-catalogo y mesatech-ep3-solicitudes aparecen Disponibles en la consola.",
+      "pasos": "RDS > Bases de datos. Confirmar identificadores independientes, estados Disponibles y clases db.t4g.micro.",
+      "limite": "Acredita el aprovisionamiento completo de las bases antes de arrancar las aplicaciones. La persistencia real posterior se demuestra en E09 y E16."
+    },
+    {
+      "id": "E09",
+      "archivo": "capturas/09-resultados-rds.jpg",
+      "titulo": "Persistencia real de los eventos válidos",
+      "observado": "Las consultas TLS a las dos RDS devolvieron tres filas por tabla de proyección: nueve eventos válidos en total. Ambas outbox estaban vacías. Se observan los seis resultados de negocio y sus UUID.",
+      "pasos": "Ejecutar mesatech-evidencias.py desde CloudShell; consultar las tablas desde sus EC2 propietarias, con certificado RDS verificado y secretos mantenidos sólo en memoria.",
+      "limite": "Corresponde al estado anterior a los lotes de carga. La verificación posterior conserva 905 filas de atención, 37 de historial y 35 de auditoría."
+    },
+    {
+      "id": "E10",
+      "archivo": "capturas/10-react-categoria.jpg",
+      "titulo": "Categoría creada desde React con Administrador",
+      "observado": "La cuenta Administrador inició sesión mediante Entra ID. El catálogo muestra la categoría Soporte EP3, ID 1, creada mediante la API protegida.",
+      "pasos": "React > Catálogo > Nueva categoría. Introducir Soporte EP3 y la descripción de prueba; guardar y comprobar la fila.",
+      "limite": "La captura acredita el alta en Catálogo. La llegada a la base de Solicitudes se comprueba en E11 y E16."
+    },
+    {
+      "id": "E11",
+      "archivo": "capturas/11-react-categoria-replicada.jpg",
+      "titulo": "Categoría recibida en Solicitudes y prioridad ALTA",
+      "observado": "Nueva solicitud permite seleccionar Soporte EP3 y ALTA. La lista de categorías procede del endpoint de categorías locales de Solicitudes, sin consultar directamente la base de Catálogo.",
+      "pasos": "Crear la prioridad ALTA en Catálogo; abrir Nueva solicitud; actualizar categorías disponibles y seleccionar la categoría replicada. Completar título y descripción.",
+      "limite": "El formulario aún no se había enviado en esta captura. Se confirmó después la solicitud 1 y su evento de atención preferente."
+    },
+    {
+      "id": "E12",
+      "archivo": "capturas/12-react-detalle-v2.jpg",
+      "titulo": "Solicitud cerrada y detalle v2 autenticado",
+      "observado": "El detalle de la solicitud 1 muestra Versión API v2 y Solicitud cerrada Sí, junto a categoría Soporte EP3, prioridad ALTA y estado CERRADA.",
+      "pasos": "Crear la solicitud ALTA; en Todas las solicitudes cambiar sucesivamente a ASIGNADA, EN_PROCESO, RESUELTA y CERRADA. Abrir Ver detalle y esperar la respuesta v2.",
+      "limite": "También se creó la solicitud 2 con prioridad BAJA y resultado ATENCION_NORMAL. Los ocho eventos producidos desde React están cruzados con sus filas RDS y logs."
+    },
+    {
+      "id": "E13",
+      "archivo": "capturas/13-brokers-topicos.jpg",
+      "titulo": "Brokers saludables y cuatro tópicos de tres particiones",
+      "observado": "Docker Compose muestra Kafka 4.1.2 y RabbitMQ 4.1.4 saludables. Los tres tópicos de negocio y mesatech.eventos.dlq tienen PartitionCount 3 y ReplicationFactor 1.",
+      "pasos": "En EC2 broker ejecutar docker compose ps y kafka-topics.sh --bootstrap-server kafka:19092 --describe; conservar la salida completa.",
+      "limite": "Un solo broker y réplica 1 responden al alcance del laboratorio; no proporcionan alta disponibilidad."
+    },
+    {
+      "id": "E14",
+      "archivo": "capturas/14-concurrencia-asignaciones.jpg",
+      "titulo": "Asignación de particiones con uno y tres consumidores",
+      "observado": "Un miembro del grupo de atención recibe las particiones 0,1,2 con concurrencia 1. Con concurrencia 3 se observan tres miembros, cada uno con una partición.",
+      "pasos": "Tras reiniciar y esperar estabilidad, ejecutar kafka-consumer-groups.sh --describe --group mesatech-solicitudes-atencion --members --verbose.",
+      "limite": "Los tiempos 70,62 s visibles corresponden a la primera ejecución c3, que coincidió con dos altas React. Para la comparación controlada se utiliza E19: 70,82 s y exactamente 300 eventos."
+    },
+    {
+      "id": "E15",
+      "archivo": "capturas/15-api-jwt-cors.jpg",
+      "titulo": "API protegida y preconsultas CORS permitidas",
+      "observado": "GET sin JWT devuelve 401; OPTIONS con origen localhost:3000 devuelve 200. Las rutas ANY v1/v2 mantienen JWT y sólo las rutas OPTIONS usan NONE.",
+      "pasos": "Consultar get_routes de API Gateway y ejecutar GET sin Authorization y OPTIONS con Origin y Access-Control-Request-Method.",
+      "limite": "La excepción OPTIONS fue autorizada expresamente por el usuario. Las operaciones de negocio siguen exigiendo JWT y roles en el BFF."
+    },
+    {
+      "id": "E16",
+      "archivo": "capturas/16-rabbit-rds-categoria.jpg",
+      "titulo": "Réplica de categoría y topología RabbitMQ",
+      "observado": "La categoría 1 Soporte EP3 existe en Catálogo y categorias_locales de Solicitudes. RabbitMQ tiene permisos separados, binding categoria.creada, cola durable, un consumidor, cero mensajes listos y cero sin confirmar. El lote controlado tiene 300/300 filas de atención y 10/10 en cada flujo restante.",
+      "pasos": "Consultar ambas RDS por TLS. En el broker ejecutar rabbitmqctl list_permissions, list_queues y list_bindings del vhost mesatech.",
+      "limite": "Las contraseñas no se imprimieron ni se incorporaron a los archivos de evidencia. Las outbox de ambos servicios están vacías."
+    },
+    {
+      "id": "E17",
+      "archivo": "capturas/17-validacion-dlq.jpg",
+      "titulo": "Rechazo del inválido y procesamiento del siguiente válido",
+      "observado": "Cada tópico muestra un rechazo en offset 2 y un guardado en offset 3, con la misma key y partición. La DLQ contiene exactamente los tres UUID rechazados.",
+      "pasos": "Ejecutar enviar.py validacion, consultar operacion.log y leer tres mensajes de mesatech.eventos.dlq desde el inicio. Cruzar UUID con el snapshot RDS.",
+      "limite": "La verificación automática confirmó que ninguno de los tres UUID inválidos tiene fila RDS. Los seis JSON de entrada se incluyen en pruebas/ep3/json."
+    },
+    {
+      "id": "E18",
+      "archivo": "capturas/18-lag-concurrencia-1.jpg",
+      "titulo": "Lag basal, pico observado y recuperación con concurrencia 1",
+      "observado": "El grupo parte sin pendientes y termina con los offsets 96,113,95 iguales a sus log-end. En el pico observado hay 278 pendientes, incluyendo particiones sin primer commit. El total es 171,48 s y la tasa nominal 1,75 eventos/s.",
+      "pasos": "Configurar KAFKA_CONCURRENCY=1 y KAFKA_DELAY_MS=500, esperar asignación estable, publicar 300 altas con UUID nuevos más 10 eventos en cada tópico restante y muestrear los grupos.",
+      "limite": "Un guion en CURRENT y LAG indica ausencia del primer commit. Se conserva el original y se calcula el pendiente desde offset inicial 0; no se omiten esas particiones."
+    },
+    {
+      "id": "E19",
+      "archivo": "capturas/19-lag-concurrencia-3.jpg",
+      "titulo": "Repetición aislada con concurrencia 3",
+      "observado": "La ejecución controlada contiene exactamente 300 altas. Los offsets finales 340,281,285 igualan sus log-end y el lag vuelve a cero. El pico observado es 240; total 70,82 s y tasa nominal 4,24 eventos/s.",
+      "pasos": "Reiniciar con concurrencia 3, esperar tres miembros y lag cero. Repetir el mismo volumen sin CRUD simultáneo, guardar manifiesto y muestreos. Restaurar después KAFKA_DELAY_MS=0.",
+      "limite": "El tiempo incluye el envío automatizado y las herramientas CLI. Es una comparación del laboratorio con muestreo periódico; no una medición de capacidad máxima del broker."
+    },
+    {
+      "id": "E20",
+      "archivo": "capturas/20-versiones-servicios.jpg",
+      "titulo": "Versiones y servicios activos",
+      "observado": "Ubuntu 24.04.5 LTS, OpenJDK 17.0.21.1, Docker 29.1.3 y Compose 2.40.3. Catálogo, Solicitudes y BFF aparecen activos. Kafka y RabbitMQ siguen saludables; concurrencia 3 y retardo 0.",
+      "pasos": "Consultar os-release, java -version, docker --version, docker compose version y systemctl is-active. Mostrar sólo los parámetros Kafka no sensibles del archivo de entorno.",
+      "limite": "Los archivos completos de versiones se incluyen junto con las evidencias. No se imprimieron las restantes variables de entorno."
+    },
+    {
+      "id": "E21",
+      "archivo": "capturas/21-cierre-ssh-ec2.jpg",
+      "titulo": "EC2 saludables y retirada del SSH temporal",
+      "observado": "Las tres EC2 están running con comprobaciones de sistema e instancia ok. Se retiraron las tres reglas SSH temporales; los grupos de MesaTech ya no tienen reglas de entrada para puerto 22.",
+      "pasos": "Revocar únicamente las reglas 22/TCP de origen temporal 54.89.198.182/32 en los tres grupos del laboratorio. Consultar después reglas e instance-status.",
+      "limite": "Para futuras tareas administrativas debe habilitarse de nuevo un origen /32 autorizado y publicar una clave efímera mediante EC2 Instance Connect. React y API permanecen operativos."
+    }
+  ],
+  "aceptacion": [
+    [
+      "Continuidad EP2",
+      "Categoría desde React, réplica RabbitMQ en RDS Solicitudes, altas ALTA/BAJA, v1/v2 y 401 sin JWT",
+      "Verificada en AWS; E10–E12, E15–E16"
+    ],
+    [
+      "Tres flujos Kafka",
+      "Ocho operaciones desde React; ambos resultados de las tres reglas; productor, consumidor, fila RDS y línea exacta",
+      "Verificados; trazabilidad.csv y verificacion.json"
+    ],
+    [
+      "Validación",
+      "Tres pares inválido/válido, misma key y partición; offsets 2 y 3; tres DLQ, cero filas inválidas y nueve filas válidas",
+      "Verificada; E09 y E17"
+    ],
+    [
+      "Lag y concurrencia",
+      "300 altas por ejecución controlada, más 10 eventos en cada tópico restante; basal, pico, recuperado y asignaciones",
+      "Verificada; E18–E19; 171,48 s frente a 70,82 s"
+    ]
+  ],
+  "resumen": "Se reconstruyó y verificó MesaTech EP3 en AWS: dos microservicios en EC2 distintas, BFF, RabbitMQ y Kafka, dos RDS privadas independientes, API HTTPS con JWT de Entra ID y React autenticado. Se ejecutaron los cuatro escenarios de aceptación de la guía. Se guardaron las capturas y los archivos originales, y se cruzaron eventos, logs, offsets y filas RDS. Las reglas SSH temporales se retiraron al finalizar.",
+  "endpoints": {
+    "catalogo": "mesatech-ep3-catalogo.ctf8uj13icdj.us-east-1.rds.amazonaws.com",
+    "solicitudes": "mesatech-ep3-solicitudes.ctf8uj13icdj.us-east-1.rds.amazonaws.com",
+    "api": "https://dv6tqzx3t7.execute-api.us-east-1.amazonaws.com"
+  },
+  "bloqueo_actual": null,
+  "versiones": [
+    [
+      "EC2 A/B/C",
+      "Ubuntu 24.04.5 LTS"
+    ],
+    [
+      "Java A/B",
+      "OpenJDK 17.0.21.1"
+    ],
+    [
+      "Backend",
+      "Spring Boot 4.1.1; tres aplicaciones y módulo compartido Eventos"
+    ],
+    [
+      "Frontend",
+      "React 19.2.8; MSAL Browser 5.20.0; MSAL React 5.7.0; Axios 1.20.0"
+    ],
+    [
+      "Broker",
+      "Docker 29.1.3; Compose 2.40.3"
+    ],
+    [
+      "RabbitMQ",
+      "4.1.4-management; vhost mesatech; exchange direct durable"
+    ],
+    [
+      "Apache Kafka",
+      "4.1.2; KRaft; cuatro tópicos × tres particiones; réplica 1"
+    ],
+    [
+      "RDS A/B",
+      "MySQL 8.4.11; db.t4g.micro; 20 GB gp3 cifrados; privadas"
+    ],
+    [
+      "Publicación",
+      "HTTP API + JWT Entra ID; VPC link + ALB interno 8080"
+    ],
+    [
+      "Pruebas",
+      "32 backend y 7 React; compilaciones correctas"
+    ],
+    [
+      "Estado final",
+      "Solicitudes: concurrencia 3; retardo 0; SSH temporal retirado"
+    ]
+  ],
+  "commits": {
+    "backend": "139eec416d155cf0f439f2c63702e566714eee44",
+    "frontend": "e348100ad07f25fbcf80b4b38804b9869fd0f44f"
+  }
+}

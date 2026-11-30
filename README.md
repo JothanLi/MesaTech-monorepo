@@ -7,11 +7,15 @@ Incluye outbox transaccional, validación antes del servicio, DLQ, reintentos y 
 
 - [Implementación, recuperación AWS y pruebas EP3](docs/EP3.md)
 - [Informe y capturas del proceso](docs/ep3/informe.html)
+- [Informe PDF: 33 páginas y 21 capturas](docs/ep3/Informe_EP3.pdf)
+- [Entrega, commits y trazabilidad](docs/ep3/ENTREGA.md)
 - [Brokers RabbitMQ y Kafka](infra/brokers/compose.yaml)
 - [Seis JSON y generador de pruebas](pruebas/ep3/)
 
 Compilar desde la raíz, o usar `-pl microservicios/catalogo -am` para incluir el
-nuevo módulo compartido `eventos`. El despliegue AWS y sus evidencias están en curso.
+nuevo módulo compartido `eventos`. El despliegue AWS y los cuatro escenarios de
+aceptación están verificados. El informe incluye las mediciones controladas de
+300 eventos con concurrencia 1 y 3 y los logs reales de los flujos de dominio.
 
 ## Evaluación parcial 2
 
@@ -23,11 +27,12 @@ y las ofrece por el BFF en `GET /v1/solicitudes/categorias`. Las solicitudes nue
 - [Pruebas P1-P8, informe y guion de presentación](docs/EVIDENCIAS.md)
 - [Docker Compose del broker](infra/rabbitmq/compose.yaml)
 
-Estado: adaptación del backend; despliegue AWS, evidencias reales e integración React
-pendientes. El frontend no estaba en el material proporcionado. Las variables DB_URL,
+Estado actual: continuidad EP2 verificada durante la reconstrucción EP3. El frontend
+se recuperó en el repositorio hermano `MesaTechFrontend`. Las variables DB_URL,
 DB_USER, DB_PASSWORD y credenciales RabbitMQ son obligatorias en cada microservicio;
 copiar los `.env.example` por componente. Java no carga `.env` automáticamente: exportar
-las variables o usar el servicio systemd incluido. Las pruebas usan H2 y mocks, no AWS.
+las variables o usar el servicio systemd incluido. Las pruebas automatizadas locales
+usan H2 y mocks; las evidencias EP3 documentan además la ejecución real en AWS.
 
 Este repositorio reúne los tres componentes backend de MesaTech como proyectos Spring Boot independientes.
 

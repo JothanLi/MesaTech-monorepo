@@ -1,0 +1,2227 @@
+[
+  {
+    "concurrency": 1,
+    "delay_ms": 500,
+    "basal": {
+      "utc": "2026-11-30T04:08:47.378119+00:00",
+      "monotonic": 3425.099233403,
+      "rows": [
+        {
+          "group": "mesatech-catalogo-auditoria",
+          "topic": "mesatech.catalogo.prioridad",
+          "partition": 1,
+          "current": 4,
+          "end": 4,
+          "lag": 0,
+          "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+        },
+        {
+          "group": "mesatech-solicitudes-atencion",
+          "topic": "mesatech.solicitudes.creadas",
+          "partition": 0,
+          "current": 4,
+          "end": 4,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+        },
+        {
+          "group": "mesatech-solicitudes-historial",
+          "topic": "mesatech.solicitudes.estado",
+          "partition": 0,
+          "current": 4,
+          "end": 4,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+        }
+      ],
+      "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          -               0               -               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          -               0               -               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          4               4               0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               0               -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          -               0               -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          -               0               -               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          -               0               -               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+    },
+    "assignment": "\nGROUP                         CONSUMER-ID                                                                   HOST            CLIENT-ID                                #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT                 TARGET-EPOCH    TARGET-ASSIGNMENT   \nmesatech-solicitudes-atencion consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1 3               -               mesatech.solicitudes.creadas:0,1,2 -               -                   \n",
+    "samples": [
+      {
+        "utc": "2026-11-30T04:09:11.668363+00:00",
+        "monotonic": 3449.389501203,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 26,
+            "end": 96,
+            "lag": 70,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          26              96              70              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          -               95              -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:09:20.663822+00:00",
+        "monotonic": 3458.384936867,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 43,
+            "end": 96,
+            "lag": 53,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          43              96              53              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          -               95              -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:09:29.607842+00:00",
+        "monotonic": 3467.328957081,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 60,
+            "end": 96,
+            "lag": 36,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          60              96              36              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          -               95              -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:09:39.164373+00:00",
+        "monotonic": 3476.885487168,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 78,
+            "end": 96,
+            "lag": 18,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          78              96              18              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          -               95              -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:09:50.373067+00:00",
+        "monotonic": 3488.094180766,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 6,
+            "end": 95,
+            "lag": 89,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          6               95              89              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:00.024194+00:00",
+        "monotonic": 3497.745307482,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 24,
+            "end": 95,
+            "lag": 71,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          24              95              71              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:08.367020+00:00",
+        "monotonic": 3506.088134102,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 39,
+            "end": 95,
+            "lag": 56,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          39              95              56              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:17.270677+00:00",
+        "monotonic": 3514.991791633,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 55,
+            "end": 95,
+            "lag": 40,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          55              95              40              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:25.572169+00:00",
+        "monotonic": 3523.293282308,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 71,
+            "end": 95,
+            "lag": 24,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          -               113             -               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          71              95              24              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:34.345159+00:00",
+        "monotonic": 3532.066273527,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 2,
+            "end": 113,
+            "lag": 111,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 86,
+            "end": 95,
+            "lag": 9,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          2               113             111             consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          86              95              9               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:43.112908+00:00",
+        "monotonic": 3540.834021537,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 15,
+            "end": 113,
+            "lag": 98,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 89,
+            "end": 95,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          15              113             98              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          89              95              6               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:10:52.080841+00:00",
+        "monotonic": 3549.801955402,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 32,
+            "end": 113,
+            "lag": 81,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 89,
+            "end": 95,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          32              113             81              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          89              95              6               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:00.424875+00:00",
+        "monotonic": 3558.145988241,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 48,
+            "end": 113,
+            "lag": 65,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 89,
+            "end": 95,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          48              113             65              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          89              95              6               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:09.574884+00:00",
+        "monotonic": 3567.295997483,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 65,
+            "end": 113,
+            "lag": 48,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 89,
+            "end": 95,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          65              113             48              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          89              95              6               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:18.061876+00:00",
+        "monotonic": 3575.782990069,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 93,
+            "end": 96,
+            "lag": 3,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 81,
+            "end": 113,
+            "lag": 32,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 89,
+            "end": 95,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          93              96              3               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          81              113             32              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          89              95              6               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:27.141324+00:00",
+        "monotonic": 3584.862438285,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 96,
+            "end": 96,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 90,
+            "end": 113,
+            "lag": 23,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 94,
+            "end": 95,
+            "lag": 1,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          96              96              0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          90              113             23              consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          94              95              1               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:35.418805+00:00",
+        "monotonic": 3593.139918117,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 96,
+            "end": 96,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 105,
+            "end": 113,
+            "lag": 8,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 95,
+            "end": 95,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          96              96              0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          105             113             8               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          95              95              0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      },
+      {
+        "utc": "2026-11-30T04:11:43.965492+00:00",
+        "monotonic": 3601.686605473,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 96,
+            "end": 96,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 113,
+            "end": 113,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 95,
+            "end": 95,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 2,
+            "end": 2,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          96              96              0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          113             113             0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          95              95              0               consumer-mesatech-solicitudes-atencion-1-e4f80770-7117-4e4f-8702-159f73802831 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-2-e10214de-41db-4641-9158-d96822435f77 /172.31.30.31   consumer-mesatech-solicitudes-historial-2\n"
+      }
+    ],
+    "send_seconds": 13.766581281000072,
+    "total_seconds": 171.47644768300006,
+    "events_per_second": 1.7495113996914318
+  },
+  {
+    "concurrency": 3,
+    "delay_ms": 500,
+    "basal": {
+      "utc": "2026-11-30T04:12:09.837031+00:00",
+      "monotonic": 3627.558145919,
+      "rows": [
+        {
+          "group": "mesatech-catalogo-auditoria",
+          "topic": "mesatech.catalogo.prioridad",
+          "partition": 0,
+          "current": 4,
+          "end": 4,
+          "lag": 0,
+          "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+        },
+        {
+          "group": "mesatech-catalogo-auditoria",
+          "topic": "mesatech.catalogo.prioridad",
+          "partition": 1,
+          "current": 8,
+          "end": 8,
+          "lag": 0,
+          "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+        },
+        {
+          "group": "mesatech-catalogo-auditoria",
+          "topic": "mesatech.catalogo.prioridad",
+          "partition": 2,
+          "current": 2,
+          "end": 2,
+          "lag": 0,
+          "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+        },
+        {
+          "group": "mesatech-solicitudes-atencion",
+          "topic": "mesatech.solicitudes.creadas",
+          "partition": 2,
+          "current": 113,
+          "end": 113,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+        },
+        {
+          "group": "mesatech-solicitudes-atencion",
+          "topic": "mesatech.solicitudes.creadas",
+          "partition": 0,
+          "current": 96,
+          "end": 96,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+        },
+        {
+          "group": "mesatech-solicitudes-atencion",
+          "topic": "mesatech.solicitudes.creadas",
+          "partition": 1,
+          "current": 95,
+          "end": 95,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+        },
+        {
+          "group": "mesatech-solicitudes-historial",
+          "topic": "mesatech.solicitudes.estado",
+          "partition": 0,
+          "current": 8,
+          "end": 8,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+        },
+        {
+          "group": "mesatech-solicitudes-historial",
+          "topic": "mesatech.solicitudes.estado",
+          "partition": 2,
+          "current": 4,
+          "end": 4,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+        },
+        {
+          "group": "mesatech-solicitudes-historial",
+          "topic": "mesatech.solicitudes.estado",
+          "partition": 1,
+          "current": 2,
+          "end": 2,
+          "lag": 0,
+          "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+        }
+      ],
+      "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          2               2               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          113             113             0               consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          96              96              0               consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          95              95              0               consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          8               8               0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          4               4               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          2               2               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+    },
+    "assignment": "\nGROUP                         CONSUMER-ID                                                                   HOST            CLIENT-ID                                #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT             TARGET-EPOCH    TARGET-ASSIGNMENT   \nmesatech-solicitudes-atencion consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3 1               -               mesatech.solicitudes.creadas:2 -               -                   \nmesatech-solicitudes-atencion consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1 1               -               mesatech.solicitudes.creadas:0 -               -                   \nmesatech-solicitudes-atencion consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2 1               -               mesatech.solicitudes.creadas:1 -               -                   \n",
+    "samples": [
+      {
+        "utc": "2026-11-30T04:12:33.656180+00:00",
+        "monotonic": 3651.377300896,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 137,
+            "end": 226,
+            "lag": 89,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 120,
+            "end": 188,
+            "lag": 68,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 119,
+            "end": 190,
+            "lag": 71,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          137             226             89              consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          120             188             68              consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          119             190             71              consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:12:42.394618+00:00",
+        "monotonic": 3660.115731926,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 153,
+            "end": 226,
+            "lag": 73,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 136,
+            "end": 189,
+            "lag": 53,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 135,
+            "end": 190,
+            "lag": 55,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          153             226             73              consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          136             189             53              consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          135             190             55              consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:12:51.256674+00:00",
+        "monotonic": 3668.977794919,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 170,
+            "end": 226,
+            "lag": 56,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 153,
+            "end": 189,
+            "lag": 36,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 152,
+            "end": 190,
+            "lag": 38,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          8               8               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          170             226             56              consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          153             189             36              consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          152             190             38              consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:13:00.163594+00:00",
+        "monotonic": 3677.884707917,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 9,
+            "end": 9,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 187,
+            "end": 226,
+            "lag": 39,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 170,
+            "end": 189,
+            "lag": 19,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 169,
+            "end": 190,
+            "lag": 21,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          9               9               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          187             226             39              consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          170             189             19              consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          169             190             21              consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:13:08.405702+00:00",
+        "monotonic": 3686.1268151,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 10,
+            "end": 10,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 201,
+            "end": 226,
+            "lag": 25,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 185,
+            "end": 189,
+            "lag": 4,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 184,
+            "end": 190,
+            "lag": 6,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          10              10              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          201             226             25              consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          185             189             4               consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          184             190             6               consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:13:17.159665+00:00",
+        "monotonic": 3694.880784174,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 10,
+            "end": 10,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 218,
+            "end": 226,
+            "lag": 8,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 189,
+            "end": 189,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 190,
+            "end": 190,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          10              10              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          218             226             8               consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          189             189             0               consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          190             190             0               consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      },
+      {
+        "utc": "2026-11-30T04:13:25.584988+00:00",
+        "monotonic": 3703.306101439,
+        "rows": [
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 0,
+            "current": 10,
+            "end": 10,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 1,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-catalogo-auditoria",
+            "topic": "mesatech.catalogo.prioridad",
+            "partition": 2,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 2,
+            "current": 227,
+            "end": 227,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 0,
+            "current": 189,
+            "end": 189,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675"
+          },
+          {
+            "group": "mesatech-solicitudes-atencion",
+            "topic": "mesatech.solicitudes.creadas",
+            "partition": 1,
+            "current": 190,
+            "end": 190,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 0,
+            "current": 12,
+            "end": 12,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 2,
+            "current": 8,
+            "end": 8,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20"
+          },
+          {
+            "group": "mesatech-solicitudes-historial",
+            "topic": "mesatech.solicitudes.estado",
+            "partition": 1,
+            "current": 4,
+            "end": 4,
+            "lag": 0,
+            "consumer": "consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19"
+          }
+        ],
+        "raw": "\nGROUP                       TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                 HOST            CLIENT-ID\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 0          10              10              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 1          12              12              0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\nmesatech-catalogo-auditoria mesatech.catalogo.prioridad 2          4               4               0               consumer-mesatech-catalogo-auditoria-1-5e612865-36cb-46c5-a313-cf11cf06df36 /172.31.24.41   consumer-mesatech-catalogo-auditoria-1\n\nGROUP                         TOPIC                        PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                   HOST            CLIENT-ID\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 2          227             227             0               consumer-mesatech-solicitudes-atencion-3-a7a4e9b3-81b5-4c2b-b074-e9660cb1d020 /172.31.30.31   consumer-mesatech-solicitudes-atencion-3\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 0          189             189             0               consumer-mesatech-solicitudes-atencion-1-9c310057-82ad-454d-8e10-c75fb74dd675 /172.31.30.31   consumer-mesatech-solicitudes-atencion-1\nmesatech-solicitudes-atencion mesatech.solicitudes.creadas 1          190             190             0               consumer-mesatech-solicitudes-atencion-2-aecb4c27-0cbf-4d36-94da-dfed242c0697 /172.31.30.31   consumer-mesatech-solicitudes-atencion-2\n\nGROUP                          TOPIC                       PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                                                    HOST            CLIENT-ID\nmesatech-solicitudes-historial mesatech.solicitudes.estado 0          12              12              0               consumer-mesatech-solicitudes-historial-4-6a308c48-2810-4275-9867-f4b95e252e7a /172.31.30.31   consumer-mesatech-solicitudes-historial-4\nmesatech-solicitudes-historial mesatech.solicitudes.estado 2          8               8               0               consumer-mesatech-solicitudes-historial-6-d2fc71ac-5c9e-4069-aa90-3c8e65be0b20 /172.31.30.31   consumer-mesatech-solicitudes-historial-6\nmesatech-solicitudes-historial mesatech.solicitudes.estado 1          4               4               0               consumer-mesatech-solicitudes-historial-5-daaa6d3d-8c0b-4a0b-b902-f335706ffd19 /172.31.30.31   consumer-mesatech-solicitudes-historial-5\n"
+      }
+    ],
+    "send_seconds": 13.417118891999962,
+    "total_seconds": 70.62137513200014,
+    "events_per_second": 4.248005641907463
+  }
+]
