@@ -12,7 +12,7 @@ jars = [root / 'bff/target/mesaTech-bff-0.0.1-SNAPSHOT.jar'] + [
 for path in jars:
     if not path.is_file():
         raise SystemExit(f'Primero compilar desde la raíz: falta {path.name}')
-files = jars + [p for folder in ('infra','pruebas/ep3') for p in (root/folder).rglob('*')
+files = jars + [p for p in (root/'infra').rglob('*')
                 if p.is_file() and p.suffix in ('.sh','.py','.yaml','.json','.sql','.service')
                 and '__pycache__' not in p.parts]
 with tarfile.open(destination,'w:gz',compresslevel=1) as archive:

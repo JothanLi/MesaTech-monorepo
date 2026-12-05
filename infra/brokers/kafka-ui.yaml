@@ -1,0 +1,7 @@
+kafka:
+  clusters:
+    - name: MesaTech EP3
+      bootstrap-servers: kafka:19092
+      read-only: true
+      default-key-serde: String
+      default-value-serde: String

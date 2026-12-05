@@ -1,0 +1,18 @@
+# Complemento opcional: docker compose -f compose.yaml -f compose.ui.yaml --profile ui up -d kafka-ui
+services:
+  kafka-ui:
+    image: ghcr.io/kafbat/kafka-ui:v1.5.1
+    profiles: ["ui"]
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+    # Por defecto sólo localhost; acceso remoto mediante túnel SSH.
+    ports: ["${KAFKA_UI_BIND_ADDRESS:-127.0.0.1}:8080:8080"]
+    environment:
+      SPRING_CONFIG_ADDITIONAL_LOCATION: file:/etc/kafkaui/application.yml
+      DYNAMIC_CONFIG_ENABLED: "false"
+      JAVA_TOOL_OPTIONS: -Xms64m -Xmx256m
+    volumes:
+      - ./kafka-ui.yaml:/etc/kafkaui/application.yml:ro
+    mem_limit: 512m

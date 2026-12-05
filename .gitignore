@@ -18,14 +18,13 @@ Thumbs.db
 .env.*
 !.env.example
 
-.env
-.env.*
-!.env.example
 *.pem
 *.key
 
 # Capturas de revisión y archivos intermedios
 /tmp/
-/output/ep3/*.tar.gz
-/output/ep3/*.sha256
-/output/ep3/*.zip
+/output/
+**/logs/
+*.log
+**/__pycache__/
+*.pyc
